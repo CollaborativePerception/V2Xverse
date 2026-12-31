@@ -332,3 +332,9 @@ This implementation is based on code from several repositories.
   year={2024}
 }
 ```
+
+## License
+
+Our original code is freely available for non-commercial academic research, including use, modification, and publication of experimental results. For commercial use, please contact the authors.
+
+Third-party components are subject to their respective licenses.
